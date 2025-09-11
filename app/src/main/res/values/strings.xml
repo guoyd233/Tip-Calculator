@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tip</string>
+    <string name="label_bill">Bill</string>
+    <string name="label_tip_percent">Tip (%)</string>
+    <string name="amount_bill_hint">Amount of Bill</string>
+    <string name="amount_tip_percent_hint">amount Tip</string>
+</resources>
