@@ -13,6 +13,11 @@
         android:text="@string/label_bill"
         android:id="@+id/label_bill"
         android:textSize="28sp"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"
+        android:minWidth="120dp"
+        android:background="@color/lightGrey"
+        android:padding="10dp"
         />
 
     <EditText
@@ -24,6 +29,10 @@
         android:layout_alignBottom="@id/label_bill"
         android:textSize="28sp"
         android:inputType="numberDecimal"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:textColor="@color/darkBlue"
+        android:gravity="center"
         />
 
     <TextView
@@ -34,6 +43,10 @@
         android:textSize="28sp"
         android:layout_below="@id/label_bill"
         android:layout_alignLeft="@id/label_bill"
+        android:layout_alignRight="@id/label_bill"
+        android:background="@color/lightGrey"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
         />
 
     <EditText
@@ -46,6 +59,32 @@
         android:layout_below="@id/label_bill"
         android:textSize="28sp"
         android:inputType="numberDecimal"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:textColor="@color/darkBlue"
+        android:gravity="center"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:background="#F00"
+        android:layout_below="@id/label_tip_percent"
+        android:layout_marginTop="20dp"
+        android:layout_alignLeft="@id/label_bill"
+        android:layout_alignRight="@id/amount_bill"
+        android:id="@+id/red_line"
+        />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:padding="10dp"
+        android:layout_below="@id/red_line"
+        android:layout_centerHorizontal="true"
+        android:text="haha"
+        android:onClick="calculate"
         />
 
 </RelativeLayout>
